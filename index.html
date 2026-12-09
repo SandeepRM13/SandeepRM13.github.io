@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandeep R M | Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sandeep R M — Third-year B.E. Computer Science and Engineering student at KPR Institute of Engineering and Technology, Coimbatore, and Full-Stack Developer skilled in Node.js, Express, PHP, and MySQL."
+  />
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="Sandeep R M | Portfolio" />
+  <meta
+    property="og:description"
+    content="Third-year B.E. CSE student at KPRIET and Full-Stack Developer building practical web applications with Node.js, Express, PHP, and MySQL."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/profile.jpeg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Fixed Top Navigation Bar -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a class="brand" href="#hero" aria-label="Sandeep R M Home">
+        <span class="brand-name">Sandeep R M</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-controls="nav-menu"
+        aria-expanded="false"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#leadership-certifications">Leadership</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-photo-wrap reveal">
+          <div class="hero-photo-ring">
+            <img
+              src="images/profile.jpeg"
+              alt="Portrait of Sandeep R M"
+              class="hero-photo"
+              width="280"
+              height="280"
+            />
+          </div>
+        </div>
+
+        <div class="hero-content reveal">
+          <h1 class="hero-title">Hi, I'm <span class="accent-text">Sandeep R M</span></h1>
+          <p class="hero-typing-line" aria-live="polite">
+            <span id="typing-text">Full-Stack Developer</span><span class="typing-cursor" aria-hidden="true">|</span>
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="resume.pdf" class="btn btn-secondary" download>Download Resume</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">01</span>
+          <h2 class="section-title">About</h2>
+        </header>
+
+        <div class="card about-card reveal">
+          <p class="about-text">
+            Third-year B.E. Computer Science and Engineering student at KPR Institute of Engineering
+            and Technology, Coimbatore, with hands-on experience building full-stack web applications
+            using Node.js, Express, PHP and MySQL. Skilled in REST API development and database design.
+            Seeking internship opportunities to build practical, real-world solutions. I have also
+            taken part in technical events, presentations and competitions, which built my confidence
+            and discipline.
+          </p>
+
+          <ul class="quick-facts" aria-label="Quick facts">
+            <li class="quick-fact-item">
+              <span class="quick-fact-label">Academic Score</span>
+              <span class="quick-fact-value">CGPA 8.47</span>
+            </li>
+            <li class="quick-fact-item">
+              <span class="quick-fact-label">Expected Graduation</span>
+              <span class="quick-fact-value">May 2028</span>
+            </li>
+            <li class="quick-fact-item">
+              <span class="quick-fact-label">Location</span>
+              <span class="quick-fact-value">Coimbatore, Tamil Nadu</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">02</span>
+          <h2 class="section-title">Education</h2>
+        </header>
+
+        <article class="card education-card reveal">
+          <div class="education-top">
+            <div>
+              <h3 class="card-title">KPR Institute of Engineering and Technology, Coimbatore</h3>
+              <p class="education-degree">B.E. Computer Science and Engineering</p>
+            </div>
+            <div class="education-meta">
+              <span class="meta-badge">CGPA 8.47</span>
+              <span class="meta-badge meta-badge-muted">Expected May 2028</span>
+            </div>
+          </div>
+
+          <div class="coursework-block">
+            <h4 class="sub-heading">Relevant Coursework</h4>
+            <ul class="chip-list" aria-label="Relevant coursework">
+              <li class="chip">Data Structures and Algorithms</li>
+              <li class="chip">Object-Oriented Programming</li>
+              <li class="chip">Database Management Systems</li>
+              <li class="chip">Operating Systems</li>
+              <li class="chip">Web Technologies</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">03</span>
+          <h2 class="section-title">Skills</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <h3 class="card-title">Languages</h3>
+            <ul class="chip-list">
+              <li class="chip">JavaScript</li>
+              <li class="chip">PHP</li>
+              <li class="chip">SQL</li>
+              <li class="chip">HTML5</li>
+              <li class="chip">CSS3</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="card-title">Backend</h3>
+            <ul class="chip-list">
+              <li class="chip">Node.js</li>
+              <li class="chip">Express.js</li>
+              <li class="chip">REST APIs</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="card-title">Databases</h3>
+            <ul class="chip-list">
+              <li class="chip">MySQL</li>
+              <li class="chip">PostgreSQL</li>
+              <li class="chip">Supabase</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card reveal">
+            <h3 class="card-title">Tools</h3>
+            <ul class="chip-list">
+              <li class="chip">Git</li>
+              <li class="chip">GitHub</li>
+              <li class="chip">VS Code</li>
+              <li class="chip">XAMPP</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">04</span>
+          <h2 class="section-title">Projects</h2>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project A -->
+          <article class="card project-card reveal">
+            <div class="project-card-body">
+              <h3 class="card-title">Digital Tourist Checkpoint System</h3>
+              <ul class="chip-list chip-list-compact" aria-label="Technologies used">
+                <li class="chip">Node.js</li>
+                <li class="chip">Express.js</li>
+                <li class="chip">MySQL</li>
+                <li class="chip">HTML</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JavaScript</li>
+              </ul>
+              <ul class="bullet-list">
+                <li>
+                  Built a full-stack platform to digitize tourist registration and checkpoint
+                  verification, replacing manual record-keeping.
+                </li>
+                <li>
+                  Implemented QR code generation and scan-based verification so officers can
+                  validate tourists instantly.
+                </li>
+                <li>
+                  Developed separate officer and admin dashboards with role-based access to
+                  tourist records.
+                </li>
+                <li>
+                  Designed a MySQL schema and REST APIs for storing and retrieving tourist and
+                  checkpoint data.
+                </li>
+              </ul>
+            </div>
+            <div class="project-card-footer">
+              <!-- Replace "#" with the repository URL when available -->
+              <a
+                href="#"
+                class="btn btn-github"
+                aria-label="View Digital Tourist Checkpoint System on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project B -->
+          <article class="card project-card reveal">
+            <div class="project-card-body">
+              <h3 class="card-title">AutoWise: Car Information and Comparison Platform</h3>
+              <ul class="chip-list chip-list-compact" aria-label="Technologies used">
+                <li class="chip">PHP</li>
+                <li class="chip">MySQL</li>
+                <li class="chip">HTML</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JavaScript</li>
+              </ul>
+              <ul class="bullet-list">
+                <li>
+                  Building a database-driven web platform for exploring and comparing cars by
+                  budget, brand, fuel type and transmission.
+                </li>
+                <li>
+                  Implemented filtering and side-by-side comparison of car specifications.
+                </li>
+              </ul>
+            </div>
+            <div class="project-card-footer">
+              <a
+                href="#"
+                class="btn btn-github"
+                aria-label="View AutoWise: Car Information and Comparison Platform on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project C -->
+          <article class="card project-card reveal">
+            <div class="project-card-body">
+              <h3 class="card-title">LAND2BIZ: AI-Based Advisory for Rural Micro-Entrepreneurs</h3>
+              <ul class="bullet-list">
+                <li>
+                  Proposed an AI-driven advisory and financial structuring solution for rural
+                  micro-entrepreneurs.
+                </li>
+                <li>Advanced to the next stage of evaluation.</li>
+              </ul>
+            </div>
+            <div class="project-card-footer">
+              <a
+                href="#"
+                class="btn btn-github"
+                aria-label="View LAND2BIZ on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project D -->
+          <article class="card project-card reveal">
+            <div class="project-card-body">
+              <h3 class="card-title">Vehicle Warning System at Blind Bends</h3>
+              <ul class="chip-list chip-list-compact" aria-label="Technologies used">
+                <li class="chip">Arduino</li>
+                <li class="chip">Load Cells</li>
+                <li class="chip">LCD</li>
+              </ul>
+              <ul class="bullet-list">
+                <li>
+                  Designed a prototype that detects approaching vehicles using load cells and
+                  alerts opposing drivers via an LCD display, aimed at reducing blind-bend
+                  collisions.
+                </li>
+              </ul>
+            </div>
+            <div class="project-card-footer">
+              <a
+                href="#"
+                class="btn btn-github"
+                aria-label="View Vehicle Warning System at Blind Bends on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project E -->
+          <article class="card project-card reveal">
+            <div class="project-card-body">
+              <h3 class="card-title">Airline Delay Dashboard</h3>
+              <ul class="bullet-list">
+                <li>
+                  Data visualization dashboard showing airline delay trends from structured data,
+                  to help users understand delay patterns.
+                </li>
+              </ul>
+            </div>
+            <div class="project-card-footer">
+              <a
+                href="#"
+                class="btn btn-github"
+                aria-label="View Airline Delay Dashboard on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Experience Section (Vertical Timeline) -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">05</span>
+          <h2 class="section-title">Experience</h2>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="card-title">Full Stack Web Development Intern</h3>
+                  <p class="timeline-org">Ether Infotech</p>
+                </div>
+                <span class="meta-badge">June 2026</span>
+              </div>
+              <ul class="bullet-list">
+                <li>
+                  Completed intensive training in HTML5, CSS3, JavaScript, Node.js, Express.js
+                  and MySQL.
+                </li>
+                <li>
+                  Applied CRUD operations, REST API design and backend integration in a capstone
+                  project (Digital Tourist Checkpoint System).
+                </li>
+                <li>Performed system testing and debugging across application modules.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Leadership & Certifications Section (Two Columns) -->
+    <section class="section" id="leadership-certifications">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">07</span>
+          <h2 class="section-title">Leadership &amp; Certifications</h2>
+        </header>
+
+        <div class="two-col-grid">
+          <article class="card reveal">
+            <h3 class="card-title">Leadership</h3>
+            <div class="leadership-item">
+              <h4 class="sub-heading">Coordinator, Youth Parliament Sangamam</h4>
+              <p class="body-muted">Helped organize and coordinate student activities.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Certifications</h3>
+            <ul class="bullet-list">
+              <li>NPTEL: Digital Transformation and Technological Innovation (Elite)</li>
+              <li>NPTEL: Privacy and Security in Online Social Media (Elite)</li>
+              <li>CCNA: Introduction to Networking (Module 1)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-kicker">08</span>
+          <h2 class="section-title">Contact</h2>
+        </header>
+
+        <div class="card contact-card reveal">
+          <p class="contact-location">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path
+                fill="currentColor"
+                d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5Z"
+              />
+            </svg>
+            <span>Coimbatore, Tamil Nadu, India</span>
+          </p>
+
+          <ul class="contact-links" aria-label="Direct contact links">
+            <li>
+              <a
+                href="mailto:sandeepramamoorthy@gmail.com"
+                class="contact-link-card"
+                aria-label="Send email to sandeepramamoorthy@gmail.com"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 3.2V18h16V7.2l-8 5-8-5ZM12 10l8-5H4l8 5Z"
+                  />
+                </svg>
+                <span>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">sandeepramamoorthy@gmail.com</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://www.linkedin.com/in/sandeep-r-m-399741327/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link-card"
+                aria-label="Visit Sandeep R M on LinkedIn"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14Zm-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75ZM6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68Zm1.39 9.94v-8.37H5.5v8.37h2.77Z"
+                  />
+                </svg>
+                <span>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">sandeep-r-m-399741327</span>
+                </span>
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="https://github.com/SandeepRM13"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-link-card"
+                aria-label="Visit Sandeep R M on GitHub"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path
+                    fill="currentColor"
+                    d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+                  />
+                </svg>
+                <span>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">SandeepRM13</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Sandeep R M | Portfolio</p>
+      <a href="#hero" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            fill="currentColor"
+            d="M12 5.414 5.707 11.707a1 1 0 0 1-1.414-1.414l7-7a1 1 0 0 1 1.414 0l7 7a1 1 0 0 1-1.414 1.414L13 5.414V20a1 1 0 1 1-2 0V5.414Z"
+          />
+        </svg>
+        <span>Back to Top</span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
